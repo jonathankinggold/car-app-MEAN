@@ -11,9 +11,6 @@ What you can do
 - Realtime with Socket IO
 - Front end and backend totally separated
 
-### Version
-1.0
-
 ### Tech
 
 This app uses a lot of open source projects to work properly:

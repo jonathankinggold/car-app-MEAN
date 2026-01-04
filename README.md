@@ -1,5 +1,4 @@
 # Commutr - Free Car Pool App
-## http://commutr-prtcrd.rhcloud.com/
 Commutr is a free car pooling app based on **Mean Stack**. Find partners for your ride very easily
 
 What you can do 
@@ -11,10 +10,6 @@ What you can do
 - **Chat Group** for every journey you post or join
 - Realtime with Socket IO
 - Front end and backend totally separated
-
-Screenshots
-
-![ss](https://raw.githubusercontent.com/pratyushcrd/car-pooling-mean-stack-app/master/screenshots/Picture1.png)!  [ss](https://raw.githubusercontent.com/pratyushcrd/car-pooling-mean-stack-app/master/screenshots/Picture2.png)![ss](https://raw.githubusercontent.com/pratyushcrd/car-pooling-mean-stack-app/master/screenshots/Picture3.png)![ss](https://raw.githubusercontent.com/pratyushcrd/car-pooling-mean-stack-app/master/screenshots/Picture4.png)![ss](https://raw.githubusercontent.com/pratyushcrd/car-pooling-mean-stack-app/master/screenshots/Picture5.png)![ss](https://raw.githubusercontent.com/pratyushcrd/car-pooling-mean-stack-app/master/screenshots/Picture6.png)
 
 ### Version
 1.0
